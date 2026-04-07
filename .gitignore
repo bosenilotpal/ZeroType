@@ -7,4 +7,9 @@ expo-env.d.ts
 node_modules/
 .expo/
 
+# Native directories — managed by Expo Prebuild (CNG)
+# Do NOT commit these. EAS Build will regenerate them in the cloud.
+android/
+ios/
 
+config.bat
